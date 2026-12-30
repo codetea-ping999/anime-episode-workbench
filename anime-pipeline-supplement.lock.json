@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "storyboarder",
+      "repo": "wonderunit/storyboarder",
+      "url": "https://github.com/wonderunit/storyboarder",
+      "commit": "8b81a25c71d5f7ca46e8d5b8e3d4f7b3968f95c2",
+      "readme": "README.md",
+      "stage": "board",
+      "code_license": "UNCONFIRMED",
+      "license_path": null,
+      "runtime_en": "Storyboard panels and shot timing; package.json build targets Win/Mac/Linux, current binaries and support unverified.",
+      "runtime_ja": "絵コンテとカット設計。package.jsonはWin/Mac/Linux対象、現行実機未確認。",
+      "rights_en": "No root license or package.json license declared; do not redistribute. User art only.",
+      "model_cards": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "ip-adapter",
+      "repo": "tencent-ailab/IP-Adapter",
+      "url": "https://github.com/tencent-ailab/IP-Adapter",
+      "commit": "62e4af9d0c1ac7d5f8dd386a0ccf2211346af1a2",
+      "readme": "README.md",
+      "stage": "identity",
+      "code_license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Reference image conditioning of supported diffusion models; GPU memory depends on base/encoder/resolution, no universal minimum stated.",
+      "runtime_ja": "参照画像条件付け。対応ベース・エンコーダー・解像度次第でVRAM変動。",
+      "rights_en": "Base checkpoints and FaceID have independent terms; FaceID card license undetermined; only authorized likeness/art.",
+      "model_cards": [
+        {
+          "repo": "h94/IP-Adapter",
+          "commit": "018e402774aeeddd60609b4ecdb7e298259dc729",
+          "license_metadata": "apache-2.0",
+          "url": "https://huggingface.co/h94/IP-Adapter/tree/018e402774aeeddd60609b4ecdb7e298259dc729"
+        },
+        {
+          "repo": "h94/IP-Adapter-FaceID",
+          "commit": "43907e6f44d079bf1a9102d9a6e56aef7a219bae",
+          "license_metadata": null,
+          "url": "https://huggingface.co/h94/IP-Adapter-FaceID/tree/43907e6f44d079bf1a9102d9a6e56aef7a219bae"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "comfyui",
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "commit": "b1236404b5548be324833da7504bf4152eface82",
+      "readme": "README.md",
+      "stage": "orchestration",
+      "code_license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Graph runtime; upstream Windows/Linux/macOS, NVIDIA/AMD/Intel/Apple support; model/node hardware requirements differ.",
+      "runtime_ja": "グラフ実行基盤。Win/Linux/macOS対応記載あり、ノードとモデルで実機要件が異なる。",
+      "rights_en": "Custom nodes, models, data and commercial services have independent terms. Cross-reference comfyui-workflow-doctor, no install.",
+      "model_cards": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "tooncrafter",
+      "repo": "Doubiiu/ToonCrafter",
+      "url": "https://github.com/Doubiiu/ToonCrafter",
+      "commit": "b0c47ff339c5e5ec45b84d0c6587850f242d41ef",
+      "readme": "README.md",
+      "stage": "interpolation",
+      "code_license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Generative cartoon interpolation; upstream 320x512 A100 ~24GB/24s at 50 steps, 24–27GB reported; community variants ~10–12GB, Windows port separate.",
+      "runtime_ja": "アニメ中割り。上流A100 320x512・50stepで約24GB/24秒、報告24–27GB。軽量版は別実装。",
+      "rights_en": "Model card license missing; weights and sketches not cleared by code license.",
+      "model_cards": [
+        {
+          "repo": "Doubiiu/ToonCrafter",
+          "commit": "7c56c5a23d9f8a9d99398e2a2491fff4bd6cffaf",
+          "license_metadata": null,
+          "url": "https://huggingface.co/Doubiiu/ToonCrafter/tree/7c56c5a23d9f8a9d99398e2a2491fff4bd6cffaf"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "framepack",
+      "repo": "lllyasviel/FramePack",
+      "url": "https://github.com/lllyasviel/FramePack",
+      "commit": "97fe5dbe06ac1f337ece08935b1076a35eefeeb9",
+      "readme": "README.md",
+      "stage": "motion",
+      "code_license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Upstream RTX 30/40/50 with fp16/bf16, Linux/Windows, 6GB GPU memory claim; >30GB model downloads; Mac not documented.",
+      "runtime_ja": "上流Linux/Windows RTX30/40/50・fp16/bf16、6GB VRAM記載、モデル30GB超。Mac未確認。",
+      "rights_en": "Model card license missing; Hunyuan-derived base terms and selected checkpoints differ. Cross-reference baseline HunyuanVideo.",
+      "model_cards": [
+        {
+          "repo": "lllyasviel/FramePackI2V_HY",
+          "commit": "86cef4396041b6002c957852daac4c91aaa47c79",
+          "license_metadata": null,
+          "url": "https://huggingface.co/lllyasviel/FramePackI2V_HY/tree/86cef4396041b6002c957852daac4c91aaa47c79"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "rife",
+      "repo": "hzwer/Practical-RIFE",
+      "url": "https://github.com/hzwer/Practical-RIFE",
+      "commit": "0ad9b77d61b63121219e605f0c00649ad05aeab0",
+      "readme": "README.md",
+      "stage": "interpolation",
+      "code_license": "MIT",
+      "license_path": "LICENSE",
+      "runtime_en": "Frame interpolation; README CPU FP32 4-thread benchmark with fixed corpus, GPU timing and OS-specific build not verified.",
+      "runtime_ja": "フレーム補間。上流CPU FP32 4スレッド測定あり。GPU実測・OS別の導入未確認。",
+      "rights_en": "README says project downloadable models MIT; linked reference weights have separate provenance; no demo footage.",
+      "model_cards": [
+        {
+          "repo": "hzwer/RIFE",
+          "commit": "01fdc7e97404120c243c3ea7b427046e5dc7643e",
+          "license_metadata": null,
+          "url": "https://huggingface.co/hzwer/RIFE/tree/01fdc7e97404120c243c3ea7b427046e5dc7643e"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "opentoonz",
+      "repo": "opentoonz/opentoonz",
+      "url": "https://github.com/opentoonz/opentoonz",
+      "commit": "376c65e9994f3dcc5792e60306c773d391ffe76a",
+      "readme": "README.md",
+      "stage": "animation",
+      "code_license": "Modified BSD",
+      "license_path": "LICENSE.txt",
+      "runtime_en": "Traditional 2D drawing, exposure and animation; Windows/macOS/Linux build docs; current binary not tested.",
+      "runtime_ja": "手描き・タイムシート・2Dアニメ。Win/macOS/Linuxビルド資料。",
+      "rights_en": "Thirdparty and MyPaint brush libraries separate. Cross-reference baseline Synfig; assets require permission.",
+      "model_cards": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "anime-segmentation",
+      "repo": "SkyTNT/anime-segmentation",
+      "url": "https://github.com/SkyTNT/anime-segmentation",
+      "commit": "55d874013a2811cdf59c365059174c7823acf5b4",
+      "readme": "README.md",
+      "stage": "mask",
+      "code_license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Anime foreground segmentation; README lists training accelerator choices including CPU/GPU; no fixed inference VRAM.",
+      "runtime_ja": "アニメ前景のマスク抽出。学習オプションCPU/GPU等、推論VRAM値は未確認。",
+      "rights_en": "Card skytnt/anime-seg Apache-2.0; training dataset and input images separate terms.",
+      "model_cards": [
+        {
+          "repo": "skytnt/anime-seg",
+          "commit": "493cb60893f47441b26ec4fb9a306bce9e342982",
+          "license_metadata": "apache-2.0",
+          "url": "https://huggingface.co/skytnt/anime-seg/tree/493cb60893f47441b26ec4fb9a306bce9e342982"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "anidoc",
+      "repo": "robbyant-research/AniDoc",
+      "url": "https://github.com/robbyant-research/AniDoc",
+      "commit": "77e0696cea9df7bb1cd2c254ba21639d3a6ab8f8",
+      "readme": "README.md",
+      "stage": "color",
+      "code_license": "Apache-2.0",
+      "license_path": "license.txt",
+      "runtime_en": "Reference-guided line art colorization; Linux, upstream RTX5000 32GB test, inference ~14GB, training 8xA100 80GB.",
+      "runtime_ja": "線画着彩。Linux・上流RTX5000 32GBで推論約14GB、学習8×A100 80GB。",
+      "rights_en": "AniDoc model MIT card, mandatory SVD custom terms and CoTracker card CC-BY-NC-4.0. Hold commercial use until all terms cleared.",
+      "model_cards": [
+        {
+          "repo": "Yhmeng1106/anidoc",
+          "commit": "cd1d29fcab5e86fefb3d12d090f9630465f05185",
+          "license_metadata": "mit",
+          "url": "https://huggingface.co/Yhmeng1106/anidoc/tree/cd1d29fcab5e86fefb3d12d090f9630465f05185"
+        },
+        {
+          "repo": "stabilityai/stable-video-diffusion-img2vid",
+          "commit": "9cf024d5bfa8f56622af86c884f26a52f6676f2e",
+          "license_metadata": "other / stable-video-diffusion-community",
+          "url": "https://huggingface.co/stabilityai/stable-video-diffusion-img2vid/tree/9cf024d5bfa8f56622af86c884f26a52f6676f2e"
+        },
+        {
+          "repo": "facebook/cotracker",
+          "commit": "60495999ebd33af25fc51d89f83d1d6de3bc18a5",
+          "license_metadata": "cc-by-nc-4.0",
+          "url": "https://huggingface.co/facebook/cotracker/tree/60495999ebd33af25fc51d89f83d1d6de3bc18a5"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "id": "natron",
+      "repo": "NatronGitHub/Natron",
+      "url": "https://github.com/NatronGitHub/Natron",
+      "commit": "b67c590acf5f44defe73a919e54eb2bd511c8780",
+      "readme": "README.md",
+      "stage": "composite",
+      "code_license": "GPL-2.0-or-later",
+      "license_path": "LICENSE.txt",
+      "runtime_en": "Node compositor; upstream Windows 10+, Linux x86-64/aarch64, macOS14+ arm64/Intel, OpenGL2 viewer; plugins vary.",
+      "runtime_ja": "ノード合成。Win10+、Linux x86-64/aarch64、macOS14+ arm64/Intel、OpenGL2。",
+      "rights_en": "Distributed binaries include other licenses; plug-ins and source assets independently reviewed.",
+      "model_cards": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "waifu2x",
+      "repo": "nagadomi/waifu2x",
+      "url": "https://github.com/nagadomi/waifu2x",
+      "commit": "cc385f97a9debfe611316aabfd5d8bb30ba2dbeb",
+      "readme": "README.md",
+      "stage": "upscale",
+      "code_license": "MIT",
+      "license_path": "LICENSE",
+      "runtime_en": "Anime-image denoise/upscale; original Torch/CUDA NVIDIA stack; Windows alternatives separate; no general Mac performance claim.",
+      "runtime_ja": "静止画の超解像・ノイズ低減。旧Torch/CUDA、Windows代替は別。Mac速度未確認。",
+      "rights_en": "NOTICE and checkpoints need separate audit. README identifies sample character as CC BY-NC; do not copy. Cross-reference baseline Video2X.",
+      "model_cards": [],
+      "runtime_tested": false
+    },
+    {
+      "id": "ltx-video",
+      "repo": "Lightricks/LTX-Video",
+      "url": "https://github.com/Lightricks/LTX-Video",
+      "commit": "50f0aef1297574a4b29acbdb874e3a363a6d5f2e",
+      "readme": "README.md",
+      "stage": "motion",
+      "code_license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "runtime_en": "Upstream tested Python3.10.5 CUDA12.2; MPS PyTorch2.3.0 tested, specific variants differ; newer LTX-2.5 separate repo. No M1 or OMEN benchmark.",
+      "runtime_ja": "上流Python3.10.5 CUDA12.2、MPS PyTorch2.3.0テスト記載。モデル別。最新LTX-2.5は別リポ。",
+      "rights_en": "Model card custom license; legacy v0.9.5 mentions OpenRail-M, exact version terms mandatory; later LTX-2 community terms separate.",
+      "model_cards": [
+        {
+          "repo": "Lightricks/LTX-Video",
+          "commit": "8984fa25007f376c1a299016d0957a37a2f797bb",
+          "license_metadata": "other",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/tree/8984fa25007f376c1a299016d0957a37a2f797bb"
+        }
+      ],
+      "runtime_tested": false
+    }
+  ]
+}
