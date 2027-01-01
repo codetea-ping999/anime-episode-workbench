@@ -4,7 +4,7 @@
 
 [English](README.md) ・ [固定SHA・権利・依存](docs/SOURCES.md) ・ [制作と合格条件](docs/VALIDATION.md)
 
-[アニメ制作補足12件](docs/ANIME_PIPELINE_SUPPLEMENT.md)
+[アニメ制作補足12件](docs/ANIME_PIPELINE_SUPPLEMENT.md) · [アニメ制作15工程の参考ルート](docs/ANIME_STUDIO_ROUTE_REFERENCES.md)
 
 ```mermaid
 flowchart LR
