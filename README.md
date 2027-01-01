@@ -4,7 +4,7 @@ Nine independently reviewed upstream projects for a staged anime production work
 
 [日本語](README.ja.md) · [Pinned sources and rights](docs/SOURCES.md) · [Acceptance and integration protocol](docs/VALIDATION.md)
 
-[Twelve supplementary anime-pipeline references](docs/ANIME_PIPELINE_SUPPLEMENT.md)
+[Twelve supplementary anime-pipeline references](docs/ANIME_PIPELINE_SUPPLEMENT.md) · [Fifteen-stage anime studio reference route](docs/ANIME_STUDIO_ROUTE_REFERENCES.md)
 
 ```mermaid
 flowchart LR
