@@ -9,7 +9,7 @@ Reviewed 2027-01-01. This is a discovery supplement, not an installation or rele
 | # | Stage / 工程 | Source / 出典 | License, limitations and dependencies / 条件 |
 |---|---|---|---|
 | 1 | Storyboard / 絵コンテ | [Storyboarder](https://github.com/wonderunit/storyboarder/tree/8b81a25c71d5f7ca46e8d5b8e3d4f7b3968f95c2) | Existing supplement, same revision. No root license or package license verified; treat as reference only until rights clarified. Desktop platform claims, current Mac compatibility untested. |
-| 2 | Line art / 線画 | [ControlNet](https://github.com/lllyasviel/ControlNet/tree/ed85cd1e25a5ed592f7d8178495b4483de0331bf) | [LICENSE](https://github.com/lllyasviel/ControlNet/blob/ed85cd1e25a5ed592f7d8178495b4483de0331bf/LICENSE) Apache-2.0 for code. SD1.5 conditioning using line/edge/scribble controls; not deterministic tracing. Original 1.0, not 1.1/nightly. [environment.yaml](https://github.com/lllyasviel/ControlNet/blob/ed85cd1e25a5ed592f7d8178495b4483de0331bf/environment.yaml) Python 3.8.5, torch 1.12.1/CUDA 11.3: legacy dependency isolation required. [Weights](https://huggingface.co/lllyasviel/ControlNet) OpenRAIL metadata; base model terms separate. |
+| 2 | Line art / 線画 | [ControlNet](https://github.com/lllyasviel/ControlNet/tree/ed85cd1e25a5ed592f7d8178495b4483de0331bf) | [LICENSE](https://github.com/lllyasviel/ControlNet/blob/ed85cd1e25a5ed592f7d8178495b4483de0331bf/LICENSE) Apache-2.0 for code. SD1.5 conditioning using line/edge/scribble controls; not deterministic tracing. Original 1.0, not 1.1/nightly; README explicitly says its dedicated anime line-drawing model was not released at this revision. [environment.yaml](https://github.com/lllyasviel/ControlNet/blob/ed85cd1e25a5ed592f7d8178495b4483de0331bf/environment.yaml) Python 3.8.5, torch 1.12.1/CUDA 11.3: legacy dependency isolation required. [Weights](https://huggingface.co/lllyasviel/ControlNet) OpenRAIL metadata; base model terms separate. |
 | 3 | Color / 着彩 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI/tree/507b58302b1a4c466d64be50aca5173c88c30da6) | [LICENSE](https://github.com/Comfy-Org/ComfyUI/blob/507b58302b1a4c466d64be50aca5173c88c30da6/LICENSE) GPL-3.0. Node-based workflow host, not itself a colorization model. Python/PyTorch and model-specific dependencies; use the existing workflow doctor and unchanged local environment. New source snapshot is not an update instruction. |
 | 4 | Layers / パーツ分離 | [Layers candidate](https://github.com/shitagaki-lab/see-through/tree/fc4440db7c076518e313f378e28b1504e9886a95) (likely), [Layers alternative](https://github.com/shitagaki-lab/CubismPartExtr/tree/eaf9a45073b9a57085b1a0472bc02e3d86271444) (alternative) | Owner-only input, exact source unresolved. See separate gates below. One-image layer generation and existing Cubism component extraction are different tasks. |
 | 5 | Rig / リグ | [Inochi core](https://github.com/Inochi2D/inochi2d/tree/08aa172c65b2f908aa8393301ce6fa85415da4d7) and [Inochi Creator](https://github.com/Inochi2D/inochi-creator/tree/dba60811cff224f8cc9ce367b1d9291bfa5f7640) | Both BSD-2-Clause ([LICENSE](https://github.com/Inochi2D/inochi2d/blob/08aa172c65b2f908aa8393301ce6fa85415da4d7/LICENSE), [LICENSE](https://github.com/Inochi2D/inochi-creator/blob/dba60811cff224f8cc9ce367b1d9291bfa5f7640/LICENSE)). Core D library/renderer vs Creator editing app. Creator requires matching 0.8.x runtime, DUB/LDC and native dependencies; Windows/Linux documented, Mac operation unverified. Inochi's own puppet format is not verified Cubism/moc3 compatibility. |
@@ -48,6 +48,15 @@ Reviewed 2027-01-01. This is a discovery supplement, not an installation or rele
 4. Evaluate local subtitle/voice from a short original script; measure Japanese transcript error, timing, duration, latency and memory; no real-person imitation.
 5. If video/model terms and device budgets allow, compare a short original clip with and without interpolation/upscaling. Check occlusion, temporal artifacts, line flicker, audio alignment and media provenance; do not judge on fps alone.
 6. Only after independent review and measured improvement consider adoption. Keep Studio unchanged here. Metadata verification is not functional QA. Cost includes hardware, storage, energy, optional paid endpoints, licenses and staff time; the advertised "$0" production claim is unverified.
+
+## 日本語での選定メモ
+
+- 絵コンテ・線画・着彩：Storyboarderは権利確認待ち。ControlNet初版の専用アニメ線画モデルはREADME上未配布。ComfyUIは実行基盤であり着彩モデルそのものではありません。
+- パーツ・リグ：See-throughは候補であり、重みの継承ライセンス・隠れ領域・PSD品質・VRAMを確認。CubismPartExtrは既存Cubism部品の抽出で用途違い。Inochi2Dは独自形式で、既存Cubismモデルを上書きしない。
+- 背景・カメラ・花びら：既存Blenderを維持し、p5.js・three.jsはオリジナル素材の演出に限定。配布物、依存、アセットの権利は別です。
+- 動画・画質：Wanの版とチェックポイントの違いを記録し、16GB GPUで動作すると断言しない。Video2Xの補間とAnime4Kの超解像は別工程で、フレーム数の増加のみを品質評価にしない。
+- 音声・字幕・楽曲・タイトル：VoxCPM2は同意のあるオリジナル音声、Whisperは日本語誤認識や時刻ずれ、ACEはコードと重みの条件、Remotionは利用形態ごとのライセンスを検証。音楽・画像・音声・フォント等の素材権利も別。
+- 先に小規模な独立試作で比較証拠を作り、既存作品・設定を保全したまま採用を判断。料金ゼロ、Mac/OMEN実稼働、制作品質は未検証。
 
 ## Source revision ledger / 固定出典一覧
 
